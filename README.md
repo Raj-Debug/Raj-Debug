@@ -1,15 +1,13 @@
 <div align="center">
 
-<a href="https://rajkaran.vercel.app">
-  <img src="./assets/header.svg" alt="Raj Karan Singh — Backend systems and applied AI" width="860" />
-</a>
+<a href="https://rajkaran.vercel.app"><img src="./assets/header.svg" alt="Raj Karan Singh — Backend systems and applied AI" width="830" /></a>
 
 <br />
 <br />
 
 <a href="https://rajkaran.vercel.app"><img src="https://img.shields.io/badge/Portfolio-rajkaran.vercel.app-0d1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio" /></a>
 <a href="https://leetcode.com/u/caughtandbowled/"><img src="https://img.shields.io/badge/LeetCode-caughtandbowled-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
-<a href="mailto:rajkaransinghpc@gmail.com"><img src="https://img.shields.io/badge/Mail-rajkaransinghpc%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Mail" /></a>
+<a href="mailto:rajkaransinghpc@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" /></a>
 
 <br />
 <br />
@@ -17,17 +15,7 @@
 ### Selected Work
 
 <p align="center">
-  <a href="https://github.com/Raj-Debug/harbor">
-    <img src="./assets/card-harbor.svg" alt="Harbor — Redis-backed webhook and job queue" width="272" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Raj-Debug/Bit-Fight">
-    <img src="./assets/card-bitfight.svg" alt="BitFight — Real-time 1v1 competitive coding arena" width="272" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Raj-Debug/DropLink">
-    <img src="./assets/card-droplink.svg" alt="DropLink — Peer-to-peer WebRTC file transfer" width="272" />
-  </a>
+  <a href="https://github.com/Raj-Debug/harbor"><img src="./assets/card-harbor.svg" alt="Harbor — Redis-backed webhook and job queue" width="264" /></a> <a href="https://github.com/Raj-Debug/Bit-Fight"><img src="./assets/card-bitfight.svg" alt="BitFight — Real-time 1v1 competitive coding arena" width="264" /></a> <a href="https://github.com/Raj-Debug/DropLink"><img src="./assets/card-droplink.svg" alt="DropLink — Peer-to-peer WebRTC file transfer" width="264" /></a>
 </p>
 
 <sub>Live deployments: <a href="https://bit-fight.vercel.app">bit-fight.vercel.app</a> &nbsp;·&nbsp; <a href="https://droplinkk.vercel.app">droplinkk.vercel.app</a> &nbsp;·&nbsp; <a href="https://rajkaran.vercel.app">rajkaran.vercel.app</a></sub>
@@ -40,16 +28,16 @@
 **Languages**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=659AD2)
 ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![Lua](https://img.shields.io/badge/Lua-0d1117?style=for-the-badge&logo=lua&logoColor=2C2D72)
+![Lua](https://img.shields.io/badge/Lua-0d1117?style=for-the-badge&logo=lua&logoColor=8086E8)
 ![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge)
 
 **Backend & Data**
 
 ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
 ![Express](https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=FFFFFF)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=699ECA)
 ![Redis](https://img.shields.io/badge/Redis-0d1117?style=for-the-badge&logo=redis&logoColor=FF4438)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=47A248)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-0d1117?style=for-the-badge&logo=socketdotio&logoColor=FFFFFF)
